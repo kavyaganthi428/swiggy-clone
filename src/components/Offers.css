@@ -1,0 +1,82 @@
+.offers-page {
+    padding: 2rem;
+    background: #f8f8f8;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .offers-title {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #282c3f;
+    font-weight: 600;
+  }
+  
+  .offers-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+  
+  .offer-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(40,44,63,0.06);
+    padding: 1.2rem;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  .offer-header {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+  }
+  
+  .offer-image {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+  
+  .offer-name {
+    font-size: 1.2rem;
+    color: #fc8019;
+    margin-bottom: 0.3rem;
+    font-weight: 600;
+  }
+  
+  .offer-description {
+    color: #686b78;
+    font-size: 0.95rem;
+  }
+  
+  .coupon-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+  }
+  
+  .coupon-code {
+    background: #f1f1f6;
+    border-radius: 6px;
+    padding: 0.4rem 1rem;
+    font-weight: bold;
+    color: #282c3f;
+    font-size: 0.9rem;
+  }
+  
+  .apply-btn {
+    background: #fc8019;
+    border: none;
+    color: #fff;
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.9rem;
+  }
+  
